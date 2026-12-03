@@ -259,4 +259,4 @@ const EmojiPickerContainer = styled.div<EmojiPickerContainerProps>`
   top: ${(props) => (props.hasIcon ? '10rem' : '2rem')};
   left: 0;
   z-index: 1;
-`
+  `
